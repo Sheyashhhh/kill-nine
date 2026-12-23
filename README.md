@@ -2,6 +2,8 @@
 
 **A stream reader that survives being killed, with proof.**
 
+![Three rows of dots, each dot 100 Wikipedia edits, after 30 kills each. Saving its place first, then the data: 2,750 edits lost. Saving the data first and its place now and then: 18,500 saved twice and 1 lost. Saving both together: 0 saved twice, 0 lost.](chart.png)
+
 It reads Wikipedia's live edit stream into a database. A second program kills it without warning, 30 times, at random moments while data is flowing. Every edit carries a Kafka offset, so what went missing or got repeated is counted exactly, against a run that was left alone.
 
 ## What happened
@@ -26,6 +28,7 @@ The first two are bugs people really ship, included on purpose. Kill times are r
 
     pip install -r requirements.txt
     python chaos.py            # about 2.5 minutes, needs internet
+    python chart.py            # redraws the picture
     python -m pytest tests
 
 Wikipedia keeps only recent history, so move `SINCE` and `UNTIL` in `chaos.py` to a day in the last week.
