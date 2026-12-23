@@ -1,0 +1,42 @@
+{
+ "window": [
+  "2026-12-22T10:00:00.000Z",
+  "2026-12-22T10:40:00.000Z"
+ ],
+ "events": 81546,
+ "dead_letters": 0,
+ "runs": {
+  "control": {
+   "kills": 0,
+   "seconds": 26.5,
+   "rows": 81546,
+   "missing": 0,
+   "unexpected": 0,
+   "repeated": 0
+  },
+  "exact": {
+   "kills": 30,
+   "seconds": 134.5,
+   "rows": 81546,
+   "missing": 0,
+   "unexpected": 0,
+   "repeated": 0
+  },
+  "late": {
+   "kills": 30,
+   "seconds": 131.2,
+   "rows": 100045,
+   "missing": 1,
+   "unexpected": 0,
+   "repeated": 18500
+  },
+  "early": {
+   "kills": 30,
+   "seconds": 117.5,
+   "rows": 78796,
+   "missing": 2750,
+   "unexpected": 0,
+   "repeated": 0
+  }
+ }
+}
